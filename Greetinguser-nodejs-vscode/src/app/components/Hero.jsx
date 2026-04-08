@@ -17,7 +17,7 @@ export function Hero({ openAuthModal }) {
     <section id="hero" className="relative flex min-h-screen items-center justify-center overflow-hidden bg-slate-50 pt-24 transition-colors dark:bg-black">
       <div className="absolute inset-0 z-0">
         <img
-          src="https://images.unsplash.com/photo-1489824904134-891ab64532f1?w=1600&auto=format&fit=crop"
+          src="/products/w-space.png"
           alt="Traffic technology"
           className="h-full w-full object-cover opacity-15 dark:opacity-30"
         />
